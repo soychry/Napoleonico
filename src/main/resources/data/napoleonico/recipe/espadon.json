@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": [" D ", "IDI", " S "], "key": {"D": "minecraft:diamond", "I": "minecraft:iron_ingot", "S": "minecraft:stick"}, "result": {"id": "minecraft:diamond_sword", "count": 1, "components": {"minecraft:custom_name": "Espada de caballero", "minecraft:custom_data": {"nap": "ESPADON"}}}}

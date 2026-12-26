@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["III", "IS ", " S "], "key": {"I": "minecraft:iron_ingot", "S": "minecraft:stick"}, "result": {"id": "minecraft:iron_axe", "count": 1, "components": {"minecraft:custom_name": "Alabarda", "minecraft:custom_data": {"nap": "ALABARDA"}}}}
